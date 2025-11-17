@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Herbarium Digital — Katalog Tanaman (with images)</title>
+  <meta name="description" content="Herbarium Digital: katalog interaktif tanaman hias, obat, dan pangan — cocok untuk pembelajaran biologi SMA/MA." />
+  <style>
+    :root{--bg:#fcfcff;--card:#fff;--muted:#666}
+    body{font-family:Inter, system-ui, -apple-system, Roboto, "Segoe UI", Arial; margin:0; background:var(--bg); color:#0b1220}
+    header{background:linear-gradient(90deg,#1e8f6e, #2aa7b7); color:white; padding:28px 20px}
+    .container{max-width:1100px;margin:18px auto;padding:0 16px}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0; opacity:.95}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+    input.search{flex:1;padding:10px;border-radius:10px;border:1px solid #e3e7ee}
+    select, button{padding:10px;border-radius:10px;border:1px solid #e3e7ee;background:white}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(15,20,30,0.06)}
+    .card h3{margin:6px 0 4px;font-size:18px}
+    .tax{font-size:13px;color:var(--muted);margin-bottom:8px}
+    .desc{font-size:14px;line-height:1.45;color:#24303a}
+    .meta{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .chip{background:#f1f6f9;padding:6px 8px;border-radius:999px;font-size:13px}
+    footer{color:var(--muted);padding:30px 20px;text-align:center}
+    .slideshow{position:relative;border-radius:10px;overflow:hidden;height:200px;background:#eef6f5;margin-bottom:10px}
+    .slideshow img{width:100%;height:200px;object-fit:cover;display:none}
+    .slideshow img.active{display:block}
+    .slideshow .controls{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;padding:0 8px}
+    .slideshow button{background:rgba(0,0,0,0.35);color:white;border:none;padding:6px 10px;border-radius:6px}
+    .small{font-size:13px;color:var(--muted)}
+    @media (max-width:600px){header{padding:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Herbarium Digital — Katalog Interaktif</h1>
+      <p class="lead">Koleksi tumbuhan terinventarisasi lengkap dengan foto lapangan; cocok untuk praktikum dan pembelajaran.</p>
+    </div>
+  </header>
+  <main class="container">
+    <div class="controls">
+      <input id="q" class="search" placeholder="Cari nama umum, genus, spesies, atau famili" />
+      <select id="filterFamily"><option value="">Semua Famili</option></select>
+      <button id="clear">Bersihkan</button>
+      <button id="export">Unduh CSV</button>
+    </div>
+    <section id="catalog">
+      <div id="grid" class="grid">
+
+
+      <article class="card" data-genus="Ixora" data-species="Ixora coccinea" data-family="Rubiaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_001.jpeg" class="active" alt="Ixora Ixora coccinea image 1"><img src="herbarium_images/img_021.jpeg" class="" alt="Ixora Ixora coccinea image 2"><img src="herbarium_images/img_041.jpeg" class="" alt="Ixora Ixora coccinea image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Ixora Ixora coccinea — Bunga Ixora</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Gentianales • Famili: Rubiaceae</div>
+        <div class="desc">Semak berkayu, daun lonjong mengilap, bunga majemuk berwarna merah/oranye, sering sebagai tanaman hias pagar.</div>
+        <div class="meta">
+          <div class="chip">Rubiaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Sansevieria" data-species="Sansevieria trifasciata" data-family="Asparagaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_002.jpeg" class="active" alt="Sansevieria Sansevieria trifasciata image 1"><img src="herbarium_images/img_022.jpeg" class="" alt="Sansevieria Sansevieria trifasciata image 2"><img src="herbarium_images/img_042.jpeg" class="" alt="Sansevieria Sansevieria trifasciata image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Sansevieria Sansevieria trifasciata — Lidah Mertua</h3>
+        <div class="tax small">Kelas: Liliopsida • Ordo: Asparagales • Famili: Asparagaceae</div>
+        <div class="desc">Daun tebal, kaku, tersusun roset; sukulen sehingga tahan kering; cocok sebagai tanaman dalam ruangan.</div>
+        <div class="meta">
+          <div class="chip">Asparagaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Ixora" data-species="Ixora javanica" data-family="Rubiaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_003.jpeg" class="active" alt="Ixora Ixora javanica image 1"><img src="herbarium_images/img_023.jpeg" class="" alt="Ixora Ixora javanica image 2"><img src="herbarium_images/img_043.jpeg" class="" alt="Ixora Ixora javanica image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Ixora Ixora javanica — Ixora Javanica</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Gentianales • Famili: Rubiaceae</div>
+        <div class="desc">Semak berkayu dengan bunga berwarna merah muda—merah terang; sering ditanam sebagai tanaman taman.</div>
+        <div class="meta">
+          <div class="chip">Rubiaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Ficus" data-species="Ficus macrocarpa" data-family="Moraceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_004.jpeg" class="active" alt="Ficus Ficus macrocarpa image 1"><img src="herbarium_images/img_024.jpeg" class="" alt="Ficus Ficus macrocarpa image 2"><img src="herbarium_images/img_044.jpeg" class="" alt="Ficus Ficus macrocarpa image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Ficus Ficus macrocarpa — Beringin Kecil</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Rosales • Famili: Moraceae</div>
+        <div class="desc">Semak padat, daun oval kecil mengkilap; tampak rimbun dan kompak.</div>
+        <div class="meta">
+          <div class="chip">Moraceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Portulaca" data-species="Portulaca grandiflora" data-family="Portulacaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_005.jpeg" class="active" alt="Portulaca Portulaca grandiflora image 1"><img src="herbarium_images/img_025.jpeg" class="" alt="Portulaca Portulaca grandiflora image 2"><img src="herbarium_images/img_045.jpeg" class="" alt="Portulaca Portulaca grandiflora image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Portulaca Portulaca grandiflora — Mawar Mex</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Caryophyllales • Famili: Portulacaceae</div>
+        <div class="desc">Herba sukulen merayap; bunga tunggal berwarna cerah; dikenal sebagai &quot;bunga pukul sembilan&quot;.</div>
+        <div class="meta">
+          <div class="chip">Portulacaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Tradescantia" data-species="Tradescantia spathacea" data-family="Commelinaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_006.jpeg" class="active" alt="Tradescantia Tradescantia spathacea image 1"><img src="herbarium_images/img_026.jpeg" class="" alt="Tradescantia Tradescantia spathacea image 2"><img src="herbarium_images/img_046.jpeg" class="" alt="Tradescantia Tradescantia spathacea image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Tradescantia Tradescantia spathacea — Tradescantia</h3>
+        <div class="tax small">Kelas: Liliopsida • Ordo: Commelinales • Famili: Commelinaceae</div>
+        <div class="desc">Herba dengan daun hijau atas dan ungu bawah; sering dijadikan tanaman hias.</div>
+        <div class="meta">
+          <div class="chip">Commelinaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Manilkara" data-species="Manilkara zapota" data-family="Sapotaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_007.jpeg" class="active" alt="Manilkara Manilkara zapota image 1"><img src="herbarium_images/img_027.jpeg" class="" alt="Manilkara Manilkara zapota image 2"><img src="herbarium_images/img_047.jpeg" class="" alt="Manilkara Manilkara zapota image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Manilkara Manilkara zapota — Ciku/Chiku</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Ericales • Famili: Sapotaceae</div>
+        <div class="desc">Pohon berkayu besar, buah berasa manis; daun mengilap; penting sebagai tanaman buah.</div>
+        <div class="meta">
+          <div class="chip">Sapotaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Duranta" data-species="Duranta erecta" data-family="Verbenaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_008.jpeg" class="active" alt="Duranta Duranta erecta image 1"><img src="herbarium_images/img_028.jpeg" class="" alt="Duranta Duranta erecta image 2"><img src="herbarium_images/img_048.jpeg" class="" alt="Duranta Duranta erecta image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Duranta Duranta erecta — Duranta</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Lamiales • Famili: Verbenaceae</div>
+        <div class="desc">Semak berkayu dengan bunga ungu keputihan; buah kecil berwarna kuning keemasan—beracun jika dimakan.</div>
+        <div class="meta">
+          <div class="chip">Verbenaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Asparagus" data-species="Asparagus densiflorus" data-family="Asparagaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_009.jpeg" class="active" alt="Asparagus Asparagus densiflorus image 1"><img src="herbarium_images/img_029.jpeg" class="" alt="Asparagus Asparagus densiflorus image 2"><img src="herbarium_images/img_049.jpeg" class="" alt="Asparagus Asparagus densiflorus image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Asparagus Asparagus densiflorus — Foxtail Fern</h3>
+        <div class="tax small">Kelas: Liliopsida • Ordo: Asparagales • Famili: Asparagaceae</div>
+        <div class="desc">Semak dengan kladoda seperti jarum; tampak rimbun seperti ekor rubah.</div>
+        <div class="meta">
+          <div class="chip">Asparagaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Bougainvillea" data-species="Bougainvillea glabra" data-family="Nyctaginaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_010.jpeg" class="active" alt="Bougainvillea Bougainvillea glabra image 1"><img src="herbarium_images/img_030.jpeg" class="" alt="Bougainvillea Bougainvillea glabra image 2"><img src="herbarium_images/img_050.jpeg" class="" alt="Bougainvillea Bougainvillea glabra image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Bougainvillea Bougainvillea glabra — Bunga Kertas</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Caryophyllales • Famili: Nyctaginaceae</div>
+        <div class="desc">Semak memanjat; braktea tipis menyerupai kertas, sering disangka kelopak bunga.</div>
+        <div class="meta">
+          <div class="chip">Nyctaginaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Aloe" data-species="Aloe vera" data-family="Asphodelaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_011.jpeg" class="active" alt="Aloe Aloe vera image 1"><img src="herbarium_images/img_031.jpeg" class="" alt="Aloe Aloe vera image 2"><img src="herbarium_images/img_051.jpeg" class="" alt="Aloe Aloe vera image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Aloe Aloe vera — Lidah Buaya</h3>
+        <div class="tax small">Kelas: Liliopsida • Ordo: Asparagales • Famili: Asphodelaceae</div>
+        <div class="desc">Sukulen berdaun berdaging berisi gel; sering digunakan sebagai tanaman obat.</div>
+        <div class="meta">
+          <div class="chip">Asphodelaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Murraya" data-species="Murraya paniculata" data-family="Rutaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_012.jpeg" class="active" alt="Murraya Murraya paniculata image 1"><img src="herbarium_images/img_032.jpeg" class="" alt="Murraya Murraya paniculata image 2"><img src="herbarium_images/img_052.jpeg" class="" alt="Murraya Murraya paniculata image 3"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Murraya Murraya paniculata — Kapur Kencana</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Sapindales • Famili: Rutaceae</div>
+        <div class="desc">Semak kecil dengan bunga putih harum; sering sebagai tanaman pagar.</div>
+        <div class="meta">
+          <div class="chip">Rutaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Syzygium" data-species="Syzygium myrtifolium" data-family="Myrtaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_013.jpeg" class="active" alt="Syzygium Syzygium myrtifolium image 1"><img src="herbarium_images/img_033.jpeg" class="" alt="Syzygium Syzygium myrtifolium image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Syzygium Syzygium myrtifolium — Syzygium</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Myrtales • Famili: Myrtaceae</div>
+        <div class="desc">Semak/pohon kecil dengan perubahan warna daun dari merah ke hijau ketika matang.</div>
+        <div class="meta">
+          <div class="chip">Myrtaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Adenium" data-species="Adenium obesum" data-family="Apocynaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_014.jpeg" class="active" alt="Adenium Adenium obesum image 1"><img src="herbarium_images/img_034.jpeg" class="" alt="Adenium Adenium obesum image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Adenium Adenium obesum — Kamboja Jepang</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Gentianales • Famili: Apocynaceae</div>
+        <div class="desc">Semak sukulen dengan caudex, bunga besar mencolok; populer sebagai bonsai.</div>
+        <div class="meta">
+          <div class="chip">Apocynaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Hibiscus" data-species="Hibiscus rosa-sinensis" data-family="Malvaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_015.jpeg" class="active" alt="Hibiscus Hibiscus rosa-sinensis image 1"><img src="herbarium_images/img_035.jpeg" class="" alt="Hibiscus Hibiscus rosa-sinensis image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Hibiscus Hibiscus rosa-sinensis — Kembang Sepatu</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Malvales • Famili: Malvaceae</div>
+        <div class="desc">Semak berkayu dengan bunga besar berbentuk terompet; banyak kultivar.</div>
+        <div class="meta">
+          <div class="chip">Malvaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Jatropha" data-species="Jatropha multifida" data-family="Euphorbiaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_016.jpeg" class="active" alt="Jatropha Jatropha multifida image 1"><img src="herbarium_images/img_036.jpeg" class="" alt="Jatropha Jatropha multifida image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Jatropha Jatropha multifida — Jatropha</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Malpighiales • Famili: Euphorbiaceae</div>
+        <div class="desc">Batang bergetah putih; daun menjari besar; bunga merah cerah.</div>
+        <div class="meta">
+          <div class="chip">Euphorbiaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Chrysanthemum" data-species="Chrysanthemum indicum" data-family="Asteraceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_017.jpeg" class="active" alt="Chrysanthemum Chrysanthemum indicum image 1"><img src="herbarium_images/img_037.jpeg" class="" alt="Chrysanthemum Chrysanthemum indicum image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Chrysanthemum Chrysanthemum indicum — Krisan</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Asterales • Famili: Asteraceae</div>
+        <div class="desc">Herba dengan bunga kepala besar; banyak warna; sering untuk hiasan.</div>
+        <div class="meta">
+          <div class="chip">Asteraceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Catharanthus" data-species="Catharanthus roseus" data-family="Apocynaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_018.jpeg" class="active" alt="Catharanthus Catharanthus roseus image 1"><img src="herbarium_images/img_038.jpeg" class="" alt="Catharanthus Catharanthus roseus image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Catharanthus Catharanthus roseus — Tapak Dara</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Gentianales • Famili: Apocynaceae</div>
+        <div class="desc">Perdu kecil; bunga sederhana namun mencolok; sumber alkaloid obat.</div>
+        <div class="meta">
+          <div class="chip">Apocynaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Dracaena" data-species="Dracaena trifasciata" data-family="Asparagaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_019.jpeg" class="active" alt="Dracaena Dracaena trifasciata image 1"><img src="herbarium_images/img_039.jpeg" class="" alt="Dracaena Dracaena trifasciata image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Dracaena Dracaena trifasciata — Sansevieria/Dracaena</h3>
+        <div class="tax small">Kelas: Liliopsida • Ordo: Asparagales • Famili: Asparagaceae</div>
+        <div class="desc">Daun tegak seperti pedang; populer sebagai tanaman dalam ruangan.</div>
+        <div class="meta">
+          <div class="chip">Asparagaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      <article class="card" data-genus="Wrightia" data-species="Wrightia antidysenterica" data-family="Apocynaceae">
+        <div class="slideshow" data-interval="4000"><img src="herbarium_images/img_020.jpeg" class="active" alt="Wrightia Wrightia antidysenterica image 1"><img src="herbarium_images/img_040.jpeg" class="" alt="Wrightia Wrightia antidysenterica image 2"><div class="controls"><button class="prev">◀</button><button class="next">▶</button></div></div>
+        <h3>Wrightia Wrightia antidysenterica — Wrightia</h3>
+        <div class="tax small">Kelas: Magnoliopsida • Ordo: Gentianales • Famili: Apocynaceae</div>
+        <div class="desc">Semak kecil dengan bunga putih harum; sering dijadikan hiasan taman.</div>
+        <div class="meta">
+          <div class="chip">Apocynaceae</div>
+          <div style="margin-left:auto" class="actions">
+            <button class="quiz">Kuis</button>
+            <button class="detail">Detail</button>
+          </div>
+        </div>
+      </article>
+    
+
+      </div>
+    </section>
+  
+    <section id="petunjuk" style="margin-top:32px;margin-bottom:24px">
+      <h2>Petunjuk Penggunaan untuk Mahasiswa</h2>
+      <p class="lead" style="font-size:15px;margin:6px 0 16px;opacity:.9">
+        Halaman ini membantu Anda menggunakan Herbarium Digital sebagai media belajar mandiri maupun pendamping praktikum.
+      </p>
+
+      <ol style="padding-left:18px;line-height:1.6;font-size:14px;color:#1f2933">
+        <li style="margin-bottom:6px;"><b>Mengenal tampilan utama.</b> Gulir ke bawah untuk melihat daftar kartu tanaman. Setiap kartu berisi nama ilmiah, nama umum, famili, deskripsi singkat, dan foto spesies.</li>
+        <li style="margin-bottom:6px;"><b>Mencari spesies tertentu.</b> Gunakan kotak pencarian di bagian atas. Ketikkan nama ilmiah, nama umum, genus, atau famili. Daftar akan otomatis memfilter sesuai kata kunci.</li>
+        <li style="margin-bottom:6px;"><b>Memfilter berdasarkan famili.</b> Gunakan menu "Semua Famili" untuk menampilkan hanya tanaman dari famili tertentu. Klik tombol "Bersihkan" untuk mengembalikan tampilan semua spesies.</li>
+        <li style="margin-bottom:6px;"><b>Melihat foto tiap spesies.</b> Setiap kartu memiliki slideshow foto di bagian atas. Gunakan tombol ◀ dan ▶ untuk melihat beberapa sudut pengambilan gambar, jika tersedia.</li>
+        <li style="margin-bottom:6px;"><b>Melatih pemahaman dengan kuis.</b> Tekan tombol <i>Kuis</i> pada kartu spesies. Bacalah pertanyaan yang muncul, lalu coba jawab dengan menyebutkan nama ilmiah, famili, ciri morfologi, dan habitat utamanya. Kuis ini bersifat reflektif (jawaban tidak dinilai otomatis).</li>
+        <li style="margin-bottom:6px;"><b>Mengakses informasi detail.</b> Tekan tombol <i>Detail</i> untuk menampilkan ringkasan identitas spesies (nama ilmiah lengkap dan famili). Gunakan informasi ini sebagai pengingat cepat saat praktikum atau pengamatan lapangan.</li>
+        <li style="margin-bottom:6px;"><b>Belajar mandiri.</b> Pilih 3–5 spesies setiap sesi belajar. Catat ciri penting (bentuk daun, tepi daun, tipe bunga, buah, dan habitus) sambil membandingkan foto yang tampil di layar dengan contoh di lapangan atau koleksi herbarium fisik.</li>
+        <li style="margin-bottom:6px;"><b>Penggunaan saat praktikum.</b> Bawa gawai (laptop atau ponsel) yang sudah menyimpan file herbarium ini secara offline. Cocokkan spesies yang ditemukan di lapangan dengan foto dan informasi yang tertera pada kartu.</li>
+        <li style="margin-bottom:6px;"><b>Menyimpan sebagai PDF.</b> Jika diperlukan, gunakan fitur <i>Print / Save as PDF</i> di browser untuk mencetak atau menyimpan tampilan daftar tanaman sebagai bahan catatan belajar.</li>
+        <li style="margin-bottom:6px;"><b>Etika penggunaan.</b> Gunakan herbarium digital ini untuk mendukung pemahaman Anda tentang keanekaragaman tumbuhan, bukan untuk menggantikan pengamatan langsung. Tetap lakukan pengamatan morfologi secara cermat pada spesimen asli.</li>
+      </ol>
+
+      <p style="margin-top:12px;font-size:13px;color:#4b5563">
+        Catatan: susunan spesies dan foto mengikuti hasil inventarisasi pada buku sumber. Jika Anda menemukan ketidaksesuaian antara spesimen lapangan dan foto, diskusikan dengan guru/dosen sebagai bahan kajian kritis.
+      </p>
+    </section>
+</main>
+  <footer>© Herbarium Digital • Untuk tujuan pendidikan</footer>
+
+  <script>
+    // init family filter
+    const entriesEls = Array.from(document.querySelectorAll('.card'));
+    const families = Array.from(new Set(entriesEls.map(el=>el.dataset.family))).sort();
+    const filterEl = document.getElementById('filterFamily');
+    families.forEach(f=>{const o=document.createElement('option');o.value=f;o.textContent=f;filterEl.appendChild(o)});
+
+    // search/filter
+    function applyFilter(){
+      const q = document.getElementById('q').value.trim().toLowerCase();
+      const fam = document.getElementById('filterFamily').value;
+      entriesEls.forEach(el=>{
+        const hay = (el.dataset.genus + ' ' + el.dataset.species + ' ' + el.dataset.family).toLowerCase();
+        const ok = (!q || hay.includes(q)) && (!fam || el.dataset.family===fam);
+        el.style.display = ok ? '' : 'none';
+      });
+    }
+    document.getElementById('q').addEventListener('input',applyFilter);
+    document.getElementById('filterFamily').addEventListener('change',applyFilter);
+    document.getElementById('clear').addEventListener('click',()=>{document.getElementById('q').value='';document.getElementById('filterFamily').value='';applyFilter()});
+
+    // quizzes and details
+    document.querySelectorAll('.quiz').forEach((btn, idx)=>{
+      btn.addEventListener('click',()=>{ const el = entriesEls[idx]; alert('KUIS: Sebutkan 3 ciri morfologi ' + el.dataset.genus + ' ' + el.dataset.species + ' dan jelaskan satu fungsi ekologis atau ekonomisnya.');});
+    });
+    document.querySelectorAll('.detail').forEach((btn, idx)=>{
+      btn.addEventListener('click',()=>{ const el = entriesEls[idx]; alert('Detail\n\nNama ilmiah: ' + el.dataset.genus + ' ' + el.dataset.species + '\nFamili: ' + el.dataset.family);});
+    });
+
+    // slideshow: auto + manual controls
+    document.querySelectorAll('.slideshow').forEach((s,i)=>{
+      const imgs = Array.from(s.querySelectorAll('img'));
+      if(imgs.length===0) return;
+      let current = 0;
+      const interval = parseInt(s.dataset.interval) || 4000;
+      let timer = null;
+
+      function show(n){
+        imgs[current].classList.remove('active');
+        current = (n + imgs.length) % imgs.length;
+        imgs[current].classList.add('active');
+      }
+      function next(){ show(current+1); }
+      function prev(){ show(current-1); }
+
+      s.querySelector('.next')?.addEventListener('click', ()=>{ next(); resetTimer(); });
+      s.querySelector('.prev')?.addEventListener('click', ()=>{ prev(); resetTimer(); });
+
+      function startTimer(){ timer = setInterval(next, interval); }
+      function stopTimer(){ if(timer){ clearInterval(timer); timer = null; } }
+      function resetTimer(){ stopTimer(); startTimer(); }
+
+      s.addEventListener('mouseenter', stopTimer);
+      s.addEventListener('mouseleave', startTimer);
+
+      startTimer();
+    });
+  </script>
+</body>
+</html>
